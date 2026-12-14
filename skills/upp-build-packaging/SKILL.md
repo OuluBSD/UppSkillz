@@ -19,8 +19,8 @@ description: Building U++ packages with uppbuilder. Multithreading is always on,
 - Build a package that depends on sibling repos with `-a` assembly roots:
 
   ```sh
-  uppbuilder CompanySkylark -a ../SkylarkManager/uppsrc -v
-  uppbuilder -m CLANG -a ../CompanySkylark/uppsrc ManagerSkylark -v
+  uppbuilder MyApp -a ../SkylarkManager/uppsrc -v
+  uppbuilder -m CLANG -a ../MyApp/uppsrc ManagerSkylark -v
   ```
 
 - Build and run from the assembly, not from a monorepo `bin/build` wrapper.
@@ -31,9 +31,9 @@ description: Building U++ packages with uppbuilder. Multithreading is always on,
 ## Sources
 
 - Upstream `ultimatepp/uppsrc/Core/Defs.h`: `INITBLOCK` and `INITBLOCK_(x)`.
-- Project examples: `CompanySkylark/uppsrc/CompanySkylark/main.cpp` (flagMAIN entry),
-  `CompanySkylark/uppsrc/CompanySkylark/CompanyModule.cpp` (`INITBLOCK_(CompanySkylark)`),
-  `CompanySkylark/AGENTS.md` (build commands).
+- Project examples: a downstream Skylark application built on SkylarkManager (flagMAIN
+  entry in `main.cpp`, `INITBLOCK_(<Name>)` in its module unit, `-a` build commands in its
+  `AGENTS.md`).
 - Historical, superseded: `ai-upp/ai/skills/build-upp-package.md` describes a `bin/build`
   wrapper and `stdsrc/` bootstrap. Not migrated.
 
@@ -47,11 +47,8 @@ description: Building U++ packages with uppbuilder. Multithreading is always on,
 
 - `Skylark.upp` lines 33-41: `custom(_NEVER)` for `.css`, `.html`, `.js`.
 - `INITBLOCK` and `INITBLOCK_(x)` exist in upstream `Defs.h` (lines 100-104).
-- `main.cpp` in CompanySkylark is guarded by `#ifdef flagMAIN`, and its package keeps
-  a mainconfig, as the comment there states.
-- `INITBLOCK_(CompanySkylark)` is used in `CompanyModule.cpp`.
-- The `-a` commands match CompanySkylark `AGENTS.md`.
-- Known project issue, not changed here: `CompanySkylark.upp` still declares
-  `mainconfig "" = "MT";`. Planner decision needed (SkylarkManager `tasks/takeover/BACKLOG.md`, item 9).
+- In the downstream application used as the example, `main.cpp` is guarded by
+  `#ifdef flagMAIN`, its package keeps a mainconfig, `INITBLOCK_(<Name>)` is used in its
+  module unit, and the `-a` commands match its `AGENTS.md`.
 
 Provenance: [HISTORY.md](../../HISTORY.md).

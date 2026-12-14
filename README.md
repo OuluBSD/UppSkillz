@@ -17,7 +17,7 @@ has one authoritative home here.
   records its source path, what was changed, and why.
 - A skill states its own verification: what was checked against upstream or project
   code, and what rests on recorded project experience.
-- Repo-specific policy stays in the repo (`ai/**` in SkylarkManager and CompanySkylark).
+- Repo-specific policy stays in the repo (for example `ai/**` in SkylarkManager).
   Those repos point here for generic material.
 
 ## Checks

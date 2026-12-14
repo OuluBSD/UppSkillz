@@ -31,7 +31,7 @@ Value first = back.GetValue(0);             // positional, not back[0]
 - Upstream `ultimatepp/uppsrc/Core/JSON.h`: `StoreAsJsonValue`, `StoreAsJson`,
   `LoadFromJsonValue`, `LoadFromJson`, `AsJSON` overloads.
 - Project trap record: `SkylarkManager/tasks/takeover/T00-context-and-rules.md`
-  ("U++ traps"). The `operator[](int)` trap broke schema validation in CompanySkylark.
+  ("U++ traps"). The `operator[](int)` trap broke schema validation in a downstream Skylark application.
 
 ## Verified
 
