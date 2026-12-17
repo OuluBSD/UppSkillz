@@ -1,0 +1,13 @@
+=== TUI DIAGNOSTICS: TuiClipGate (Frame 2) ===
+Timestamp: 12/17/2026 16:42:45 (uptime 68215655 ms)
+Screen size: (80, 24) cells (640x384 px)
+Loop level: 1
+Top windows count: 1
+  [0] N3Upp9TopWindowE : 0x7fffb94fd650 Rect: [0, 0] - [640, 400] : (640, 400) Open: true Visible: true InLoop: false
+       Title: ""
+Focus ctrl: N3Upp10TuiDnDLoopE : 0x7fffb94fd280(parent 13DnDTestSource)
+Caret pos: [0, 0] Visible: false
+Color policy: RGB
+Border policy: 1
+Overlaps: 0
+===================================================

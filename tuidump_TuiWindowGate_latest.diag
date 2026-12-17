@@ -1,0 +1,13 @@
+=== TUI DIAGNOSTICS: TuiWindowGate (Frame 2) ===
+Timestamp: 12/17/2026 16:43:23 (uptime 68253290 ms)
+Screen size: (80, 25) cells (640x400 px)
+Loop level: 1
+Top windows count: 1
+  [0] 7MainWin : 0x7ffffed79800 Rect: [0, 0] - [640, 400] : (640, 400) Open: true Visible: true InLoop: true
+       Title: "gate_window"
+Focus ctrl: 7MainWin : 0x7ffffed79800
+Caret pos: [0, 0] Visible: false
+Color policy: RGB
+Border policy: 1
+Overlaps: 0
+===================================================

@@ -1,0 +1,13 @@
+=== TUI DIAGNOSTICS: TuiKbdGate (Frame 4) ===
+Timestamp: 12/17/2026 16:41:23 (uptime 68133650 ms)
+Screen size: (80, 25) cells (640x400 px)
+Loop level: 1
+Top windows count: 1
+  [0] 3Win : 0x7ffe6af29e40 Rect: [0, 0] - [640, 400] : (640, 400) Open: true Visible: true InLoop: true
+       Title: "kbdgate"
+Focus ctrl: N3Upp9EditFieldE : 0x7ffe6af29fb0(parent 3Win)
+Caret pos: [0, 0] Visible: true
+Color policy: RGB
+Border policy: 1
+Overlaps: 0
+===================================================
